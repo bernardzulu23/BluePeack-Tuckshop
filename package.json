@@ -1,0 +1,26 @@
+{
+  "name": "bluepeack-shop",
+  "version": "1.0.0",
+  "description": "Community Center Tuckshop Website",
+  "main": "index.html",
+  "scripts": {
+    "serve": "firebase serve",
+    "deploy": "firebase deploy",
+    "build": "echo 'No build step required for static site'",
+    "start": "firebase serve --only hosting"
+  },
+  "dependencies": {
+    "firebase": "^12.2.1"
+  },
+  "devDependencies": {
+    "firebase-tools": "^13.0.0"
+  },
+  "keywords": [
+    "ecommerce",
+    "tuckshop",
+    "community",
+    "firebase"
+  ],
+  "author": "Bluepeack Shop",
+  "license": "MIT"
+}
